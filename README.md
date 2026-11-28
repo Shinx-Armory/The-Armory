@@ -2,7 +2,8 @@
 FTL MV Addon
 Ever wanted a tech tree?
 
-The Armory allows for heavy customization to humans, similarly to how the onboard lab works. You need at least 1 human onboard and an extra option will pop up in your box menu. From there you can modify weapons, armor, helmets, and equipment. Upgrades can be done to strengthen them in combat or at maintaining your ship. 
+The Armory allows for heavy customization to humans, similarly to how the onboard lab works. You need at least 1 human onboard and an extra option will pop up in your box menu. From there you can modify weapons, armor, helmets, and equipment. 
+Upgrades can be done to strengthen them in combat or at maintaining your ship. 
 OTHER RACES NOW SUPPORTED
 
 Many play styles are supported and the mod boasts over 120 upgrades (150 including other races)! You can now even recruit humans and send them on short special missions called Expeditions. 
