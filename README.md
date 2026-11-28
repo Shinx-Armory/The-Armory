@@ -1,4 +1,5 @@
-https://files.catbox.moe/dnz306.jpg
+<img width="6141" height="3456" alt="Star148 3" src="https://github.com/user-attachments/assets/2a883a8b-fa0d-4de0-98cd-96b37afc32af" />
+
 
 # The-Armory
 FTL MV Addon
