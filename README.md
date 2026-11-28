@@ -26,5 +26,6 @@ Please do DM your suggestions, requests, or found bugs. Thank you!
 
 
 
-[<img width="6144" height="2633" alt="Star193" src="https://github.com/user-attachments/assets/4f188e6e-cad1-49f5-9f0e-97d10068998c" />](https://github.com/Shinx-Armory/The-Armory/releases)
+[<img width="9200" height="2727" alt="Star91 2" src="https://github.com/user-attachments/assets/55958ab6-b5bb-4b34-a214-d4a818f2bba0" />
+](https://github.com/Shinx-Armory/The-Armory/releases)
 [Full list of patch notes from Newest to Oldest:](https://github.com/Shinx-Armory/The-Armory/blob/main/Change%20Log)
