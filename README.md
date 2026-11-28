@@ -24,6 +24,10 @@ Please do DM your suggestions, requests, or found bugs. Thank you!
 
 
 
+
+
+
+
 Full list of patch notes from Newest to Oldest:
 
 The Armory 3.2 - Logistical Advancement
