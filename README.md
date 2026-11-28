@@ -25,7 +25,7 @@ Core Features:
 Please do DM your suggestions, requests, or found bugs. Thank you!
 
 
-
+[Full list of patch notes from Newest to Oldest:](https://github.com/Shinx-Armory/The-Armory/blob/main/Change%20Log)
 [<img width="9200" height="2727" alt="Star91 2" src="https://github.com/user-attachments/assets/55958ab6-b5bb-4b34-a214-d4a818f2bba0" />
 ](https://github.com/Shinx-Armory/The-Armory/releases)
-[Full list of patch notes from Newest to Oldest:](https://github.com/Shinx-Armory/The-Armory/blob/main/Change%20Log)
+
