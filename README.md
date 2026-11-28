@@ -26,11 +26,4 @@ Please do DM your suggestions, requests, or found bugs. Thank you!
 
 
 
-
-
-
-
-
-Full list of patch notes from Newest to Oldest:
-
-[Change Log](https://github.com/Shinx-Armory/The-Armory/blob/main/Change%20Log)
+[Full list of patch notes from Newest to Oldest:](https://github.com/Shinx-Armory/The-Armory/blob/main/Change%20Log)
