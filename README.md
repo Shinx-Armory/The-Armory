@@ -12,12 +12,19 @@ OTHER RACES NOW SUPPORTED
 Many play styles are supported and the mod boasts over 120 upgrades (150 including other races)! You can now even recruit humans and send them on short special missions called Expeditions. 
 
 Core Features:
+
 -Large Tech Tree for Humans, offering heavy customization.
+
 -Synergies between upgrades.
+
 -Ship-focused upgrades that repair faster, provide extra power, and defend your systems.
+
 -Expeditions (Mini text dungeons)
+
 -Armaments Bay (Powers for your humans)
+
 -Evolutionary Lab (Upgrades for other races)
+
 -Properly balanced around base MV.
 
 "The Multiverse is your reference, the sectors your color palette, humans your canvas, and you the artist."
