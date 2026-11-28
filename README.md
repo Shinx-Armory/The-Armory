@@ -1,5 +1,4 @@
-<img width="6141" height="3456" alt="Star148 3" src="https://github.com/user-attachments/assets/2a883a8b-fa0d-4de0-98cd-96b37afc32af" />
-
+<img width="6141" height="3456" alt="Star148 3(1)" src="https://github.com/user-attachments/assets/cc35ab0c-7b5d-4653-bf27-4561521ba478" />
 
 # The-Armory
 FTL MV Addon
